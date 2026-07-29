@@ -1,7 +1,8 @@
 [project]
 name = "confluence"
-version = "0.1.0"
-description = "Topology and attribute analysis for vector stream networks: stream order, mainstem, network structure, cross sections"
+version = "1.0.0"
+description = "Compute stream network topology and derived attributes -- Strahler order, mainstem, network/path IDs, upstream/downstream queries, and cross sections -- for a vector stream network"
+license = "MIT"
 authors = [
     {name = "Arthur Koehl", email = "avkoehl@ucdavis.edu"}
 ]

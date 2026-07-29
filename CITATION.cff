@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "confluence"
+abstract: "Given a vector stream network, confluence computes topology and derived attributes: Strahler order, mainstem, network/path IDs, upstream/downstream queries, and cross sections."
+authors:
+  - family-names: "Koehl"
+    given-names: "Arthur"
+    email: "avkoehl@ucdavis.edu"
+    affiliation: "University of California, Davis"
+repository-code: "https://github.com/avkoehl/confluence"
+url: "https://github.com/avkoehl/confluence"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-07-29"
+keywords:
+  - stream network
+  - topology
+  - stream order
+  - cross sections
